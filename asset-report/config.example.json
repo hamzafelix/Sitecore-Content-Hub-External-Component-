@@ -1,0 +1,7 @@
+{
+  "title": "Asset Report",
+  "pageSize": 20,
+  "definitionName": "M.Asset",
+  "searchIdentifier": "AssetSearch",
+  "debug": true
+}
